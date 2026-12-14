@@ -1,0 +1,31 @@
+STRAM — State-Space Temporal and Reliability-Adaptive Mamba Fusion
+Research licence: attribution, non-commercial, redistribution with permission
+
+Copyright (c) 2026 The STRAM Authors (Yunnan Normal University)
+
+This repository contains new code written for the STRAM paper and modified copies of code
+distributed with OpenCOOD, V2V4Real / DAIR-V2X-Seq and TraF-Align. The upstream portions are
+identified by their original headers in the source files and in THIRD_PARTY_NOTICES.md, and remain
+the property of their respective authors under the terms they were released with:
+
+  TDG-Attribution-NonCommercial-NoDistrib
+
+Permission is granted to use, copy and modify this software for non-commercial research and
+teaching, provided that:
+
+1. Attribution. Any publication, report or redistributed work that uses this software cites the
+   STRAM paper listed in README.md, together with the upstream works it builds on (OpenCOOD /
+   OPV2V and TraF-Align), and keeps the original copyright and licence headers in the source files.
+2. Non-commercial. The software may not be used, in whole or in part, for commercial products or
+   commercial services without a separate written agreement.
+3. Upstream portions. The files listed in THIRD_PARTY_NOTICES.md were released by their authors
+   under TDG-Attribution-NonCommercial-NoDistrib, which permits research modification and restricts
+   redistribution. They are included here unmodified apart from the integration changes described in
+   that file, with their original copyright notices intact, solely so that the results in the paper
+   can be reproduced. Rights in them stay with their authors. If you are a rights holder and object
+   to this inclusion, contact the corresponding author and the material will be removed.
+4. No warranty. The software is provided "as is", without warranty of any kind. The authors are not
+   liable for any damage arising from its use.
+
+This licence does not grant any rights over the V2V4Real or DAIR-V2X-Seq datasets, which are
+governed by their own terms and must be obtained from their publishers.

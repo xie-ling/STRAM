@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+logs/
+checkpoints/
+*.pth
+*.pt
+*.tar.gz
+*.zip
+vis_*/
+visualization/

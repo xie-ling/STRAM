@@ -1,0 +1,16 @@
+torch>=2.1
+torchvision>=0.16
+numpy<2.0
+einops>=0.7
+easydict
+PyYAML
+scipy
+scikit-learn
+numba
+shapely
+open3d
+timm
+matplotlib
+tensorboardX
+tqdm
+spconv-cu120
